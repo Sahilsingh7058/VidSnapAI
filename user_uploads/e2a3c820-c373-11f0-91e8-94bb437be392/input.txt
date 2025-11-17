@@ -1,0 +1,12 @@
+file '65b183088ef17846c895091dcc7ff801.jpg'
+duration 1
+file '05ST-METGALA-SRK-pcwf-articleLarge-v3.webp'
+duration 1
+file '101260613.webp'
+duration 1
+file 'gettyimages-2213056768.jpg'
+duration 1
+file 'New-Project-45.webp'
+duration 1
+file 'shah-rukh-khan.webp'
+duration 1

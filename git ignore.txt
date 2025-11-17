@@ -1,0 +1,43 @@
+# Python Virtual Environments
+# Never commit your packages
+venv/
+.venv/
+env/
+
+# Environment Variables
+# Contains secret keys and API keys
+.env
+*.env
+
+# Python Artifacts
+# Bytecode and cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Project-Specific Generated Content
+# ---------------------------------
+
+# Ignore the user-uploaded images, converted JPGs,
+# desc.txt, input.txt, and _ready files
+user_uploads/
+
+# Ignore the final generated MP4 videos
+static/reels/
+
+# Ignore the worker script's state file
+done.txt
+
+
+# OS / Editor specific
+# ---------------------------------
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
